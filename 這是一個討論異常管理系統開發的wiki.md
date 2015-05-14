@@ -1,1 +1,1 @@
-Welcome to the ExceptSystem wiki!
+歡迎留言!
